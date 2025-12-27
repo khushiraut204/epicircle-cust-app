@@ -4,7 +4,6 @@
     "slug": "customer",
     "version": "1.0.0",
     "orientation": "portrait",
-   // "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -24,6 +23,18 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "77f86dc9-9628-4a1f-8d5c-36630dd2b849"
+      }
+    },
+    "owner": "khushiraut2704",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/77f86dc9-9628-4a1f-8d5c-36630dd2b849"
     }
   }
 }
